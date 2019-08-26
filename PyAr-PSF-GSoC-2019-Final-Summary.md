@@ -30,7 +30,7 @@ the requirements.txt installation:
 [setup]:https://github.com/PyAr/pyafipws/blob/gsoc-2019-final/setup.py
 [dep-setup]:https://github.com/PyAr/pyafipws/commit/f751fe277c628f38aaa05e5ea2e672e8d4ca566f
 
-* Deploy integracion continua with Travis CI:
+* Deploy continuous integration with Travis CI:
 
     * [Desarrollo y pruebas][travis]    
     * [Travis file][file-travis]
