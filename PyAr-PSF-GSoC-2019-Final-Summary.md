@@ -1,4 +1,4 @@
-![](https://avatars0.githubusercontent.com/u/5481605?s=70&v=4)![](https://avatars0.githubusercontent.com/u/1525981?s=70&v=4)![](https://avatars0.githubusercontent.com/u/49107024?s=70&v=4)
+![](https://avatars0.githubusercontent.com/u/5481605?s=70&v=4)![](https://avatars0.githubusercontent.com/u/1525981?s=70&v=4)
 
 ## GSoC 2019 Final 
 
