@@ -72,47 +72,30 @@
 
 * Increased code coverage for following scripts:
 
-  * [PR#71 - pyfepdf.py](https://github.com/PyAr/pyafipws/pull/71)
+    | Pull Request  | What's it about                                                                                                 |                                       
+    | ------------- | --------------------------------------------------------------------------------------------------------------- | 
+    | [PR#71 - pyfepdf.py](https://github.com/PyAr/pyafipws/pull/71) | This PR adds unit tests for the script pyfepdf.py and also increase the coverage for this script. For the above purpose, some additional files are also modified. - Added unit tests for pyfepdf.py. - Increased coverage to 80% on python 3
+    | [PR#72 - wsaa.py](https://github.com/PyAr/pyafipws/pull/72)    | This PR adds unit tests for **wsaa.py** script and also increases coverage.- added unit tests for **wsaa.py** - updated cassettes - increased coverage to 72% for both versions
+    | [PR#73 - wsbfev1.py](https://github.com/PyAr/pyafipws/pull/73) |This PR add unit tests for **wsbfev1.py** script. - added unit tests for **wsbfev1.py** - updated cassettes - increased coverage to 86% 
+    | [PR#74 - wscdc.py](https://github.com/PyAr/pyafipws/pull/74)   | This PR adds unit tests for the script **wscdc.py** and increases its code coverage. - added unit tests for **wscdc.py** - updated cassettes - increased coverage to 85% for **wscdc.py**
+    | [PR#75 - wsct.py](https://github.com/PyAr/pyafipws/pull/75)    | This PR adds unit tests for the script **wsct.py** and also increases the code coverage for the same. - added unit tests for **wsct.py** - updated cassettes - increased code coverage to 59% for **wsct.py** 
+    | [PR#76 - wsfev1.py](https://github.com/PyAr/pyafipws/pull/76)  | This PR adds unit tests for the script **wsfev1.py** and increases its code coverage. - added unit tests for **wsfev1.py** - updated cassettes - increased code coverage to 88% for **wsfev1.py**
+    | [PR#77 - wsfexv1.py](https://github.com/PyAr/pyafipws/pull/77) | This PR adds unit tests for the script **wsfexv1.py** and also increases its code coverage. - added unit tests for wsfexv1.py - updated cassettes - increased code coverage to 84%
+    | [PR#78 - wslsp.py](https://github.com/PyAr/pyafipws/pull/78)   | This PR adds unit tests for the script **wslsp.py** and also increases its coverage. - added unit tests - updated cassettes - added **wslsp.ini** file - increased coverage to 83% for **wslsp.py**
+    | [PR#79 - wsltv.py](https://github.com/PyAr/pyafipws/pull/79)   | This PR add unit tests for the script wsltv.py and also increases its code coverage. -added unit tests for wsltv.py -added wsltv.ini file -renamed test xml file -increased coverage to 85%
+    | [PR#80 - wslum.py](https://github.com/PyAr/pyafipws/pull/80)   | This PR adds unit tests for the script **wslum.py** and also increases its coverage. - added unit tests for **wslum.py** - updated cassettes - added **wslum.ini** file - increased coverage to 76%
+    | [PR#81 - wsmtx.py](https://github.com/PyAr/pyafipws/pull/81)   | This PR adds unit tests for the script **wsmtx.py** and also increases its coverage. - added unit tests for **wsmtx.py** script - updated cassettes - increased coverage to 80%
+    | [PR#82 - wsremcarne.py](https://github.com/PyAr/pyafipws/pull/82) | This PR adds unit tests for the script **wsremcarne.py** and also increases its coverage. - added unit tests for **wsremcarne.py** - updated cassettes - added **wsremcarne.ini** file - increased coverage to 85 %
+    | [PR#86 - rece1.py](https://github.com/PyAr/pyafipws/pull/86)   | This PR adds unit tests for the script **rece1.py** and also increase its coverage. - added unit tests for **rece1.py** - updated cassettes - updated **.coveragerc** file - increased coverage to 76%
+    | [PR#87 - receb1.py](https://github.com/PyAr/pyafipws/pull/87)  | This PR adds unit tests for the script **receb1.py** and also increases its coverage. - added unit tests for **receb1.py** - updated cassettes - updated **.coveragerc** file - increased coverage to 83%
+    | [PR#88 - recex1.py](https://github.com/PyAr/pyafipws/pull/88)  | This PR adds units tests for recex1.py and also increases its coverage - added unit tests for **recex1.py** - updated cassettes - added **entrada_recex1.txt** file for testing - increased coverage to 83%
+    | [PR#89 - recem.py](https://github.com/PyAr/pyafipws/pull/89)   | This PR adds unit tests for the script **recem.py** and increases its coverage. added unit tests for **recem.py** - added cassettes - updated **.coveragerc** file - increased code coverage to 76%
+    | [PR#94 - pyemail.py](https://github.com/PyAr/pyafipws/pull/94) | This PR adds unit tests for the script **pyemail.py** and also increases its coverage. - added unit tests for **pyemail.py** - updated .coveragerc file - updated workflow file to **copy rece.ini** - increased coverage to 78%
+    | [PR#95 - pyi25.py](https://github.com/PyAr/pyafipws/pull/95)   | This PR adds unit tests for the script **pyi25.py** and increased coverage. added unit tests for the script **pyi25.py** - updated **requirements-dev.txt** file - updated **.coveragerc** - increased coverage upto 82%
+    | [PR#96 - pyqr.py](https://github.com/PyAr/pyafipws/pull/96)    | This PR adds unit tests for the script pyqr.py and also increases its coverage. added unit tests for pyqr.py - updated .coveragerc file - updated requirements-dev.txt file - added sample QR image for testing - increased code coverage to 86% for pyqr.py
+    | [PR#97 - ws_sr_padron.py](https://github.com/PyAr/pyafipws/pull/97) | This PR adds some units tests for the script ws_sr_padron.py and also increases its coverage. - added unit tests for **ws_sr_padron.py** - added cassettes - added test csv file - increased coverage to 67% for this script
 
-  * [PR#72 - wsaa.py](https://github.com/PyAr/pyafipws/pull/72)
-
-  * [PR#73 - wsbfev1.py](https://github.com/PyAr/pyafipws/pull/73)
-
-  * [PR#74 - wscdc.py](https://github.com/PyAr/pyafipws/pull/74)
-
-  * [PR#75 - wsct.py](https://github.com/PyAr/pyafipws/pull/75)
-
-  * [PR#76 - wsfev1.py](https://github.com/PyAr/pyafipws/pull/76)
-
-  * [PR#77 - wsfexv1.py](https://github.com/PyAr/pyafipws/pull/77)
-
-  * [PR#78 - wslsp.py](https://github.com/PyAr/pyafipws/pull/78)
-
-  * [PR#79 - wsltv.py](https://github.com/PyAr/pyafipws/pull/79)
-
-  * [PR#80 - wslum.py](https://github.com/PyAr/pyafipws/pull/80)
-
-  * [PR#81 - wsmtx.py](https://github.com/PyAr/pyafipws/pull/81)
-
-  * [PR#82 - wsremcarne.py](https://github.com/PyAr/pyafipws/pull/82)
-
-  * [PR#86 - rece1.py](https://github.com/PyAr/pyafipws/pull/86)
-
-  * [PR#87 - receb1.py](https://github.com/PyAr/pyafipws/pull/87)
-
-  * [PR#88 - recex1.py](https://github.com/PyAr/pyafipws/pull/88)
-
-  * [PR#89 - recem.py](https://github.com/PyAr/pyafipws/pull/89)
-
-  * [PR#94 - pyemail.py](https://github.com/PyAr/pyafipws/pull/94)
-
-  * [PR#95 - pyi25.py](https://github.com/PyAr/pyafipws/pull/95)
-
-  * [PR#96 - pyqr.py](https://github.com/PyAr/pyafipws/pull/96)
-
-  * [PR#97 - ws_sr_padron.py](https://github.com/PyAr/pyafipws/pull/97)
-
-**The final code coverage was increased upto 81%.**
+**The final code coverage was increased to 81%.**
 
 ---------------
 ## Work left out
