@@ -1,17 +1,5 @@
 # GSoC'24 PSF @ PyAr pyafipws Final Submission Report - [Abhishek Soni]
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Project Overview](#project-overview)
-3. [Objectives](#objectives)
-4. [Implemented Features](#implemented-features)
-5. [Challenges Faced](#challenges-faced)
-6. [Future Work](#future-work)
-7. [Conclusion](#conclusion)
-8. [Acknowledgments](#acknowledgments)
-
-## Introduction
-
 <div align="center">
   <img src="https://avatars.githubusercontent.com/u/89120140?v=4" alt="Abhishek Soni" width="100" style="border-radius: 100%;">
   <h3>🎓 Final Year B.Tech Student | 💻 Computer Science Engineering</h3>
@@ -85,42 +73,42 @@ As a cornerstone of my GSoC project, I spearheaded the development of an extensi
     <tr>
       <td>formato_csv.py</td>
       <td>test_formato_csv.py</td>
-      <td>95%</td>
+      <td>88%</td>
       <td>CSV operations, data integrity</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/151">https://github.com/PyAr/pyafipws/pull/151</a></td>
     </tr>
     <tr>
       <td>formato_dbf.py</td>
       <td>test_formato_dbf.py</td>
-      <td>92%</td>
+      <td>95%</td>
       <td>DBF file handling, data validation</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/155">https://github.com/PyAr/pyafipws/pull/155</a></td>
     </tr>
     <tr>
       <td>formato_sql.py</td>
       <td>test_formato_sql.py</td>
-      <td>88%</td>
+      <td>93%</td>
       <td>SQL query generation, DB interactions</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/156">https://github.com/PyAr/pyafipws/pull/156</a></td>
     </tr>
     <tr>
       <td>formato_txt.py</td>
       <td>test_formato_txt.py</td>
-      <td>97%</td>
+      <td>88%</td>
       <td>Text parsing, data extraction</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/157">https://github.com/PyAr/pyafipws/pull/157</a></td>
     </tr>
     <tr>
       <td>formato_xml.py</td>
       <td>test_formato_xml.py</td>
-      <td>93%</td>
+      <td>88%</td>
       <td>XML validation, data serialization</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/160">https://github.com/PyAr/pyafipws/pull/160</a></td>
     </tr>
     <tr>
       <td>formato_json.py</td>
       <td>test_formato_json.py</td>
-      <td>96%</td>
+      <td>83%</td>
       <td>JSON handling, schema validation</td>
       <td><a href="https://github.com/PyAr/pyafipws/pull/162">https://github.com/PyAr/pyafipws/pull/162</a></td>
     </tr>
@@ -379,12 +367,71 @@ While the Python wrapper approach was intresting, the project ultimately benefit
 
 
 
-## Implemented Features
+# Journey Insights: GSoC 2024 Blog Series
 
-## Challenges Faced
+| Blog Number | Link |
+|:-----------:|:----:|
+| Blog 1 | [Read my Blog 1](https://social.python-gsoc.org/@Soni/112552623264386019) |
+| Blog 2 | [Read my Blog 2](https://social.python-gsoc.org/@Soni/112591776475194519) |
+| Blog 3 | [Read my Blog 3](https://social.python-gsoc.org/@Soni/112631600565792085) |
+| Blog 4 | [Read my Blog 4](https://social.python-gsoc.org/@Soni/112670623403072735) |
+| Blog 5 | [Read my Blog 5](https://social.python-gsoc.org/@Soni/112701019875089160) |
+| Blog 6 | [Read my Blog 6](https://social.python-gsoc.org/@Soni/112750702158613546) |
+| Blog 7 | [Read my Blog 7](https://social.python-gsoc.org/@Soni/112870988261422957) |
 
-## Future Work
+# Future Work
 
-## Conclusion
+## GitHub Workflow Integration for VBS and COM Automation Tests
 
-## Acknowledgments
+A key area for future development is the integration of VBS and COM automation tests, written in PowerShell, into the GitHub workflow. This enhancement will significantly improve the continuous integration process for Windows-specific components of PyAfipWs. Key steps include:
+
+1. Updating the GitHub Actions workflow to include a Windows environment
+2. Configuring the necessary COM components and dependencies in the CI environment
+3. Executing PowerShell scripts as part of the test suite
+4. Handling and reporting test results within the GitHub Actions interface
+
+This integration will ensure that Windows-specific functionality is consistently tested with each code change, maintaining the reliability of PyAfipWs across different platforms.
+
+## Automated Documentation
+
+While not an immediate priority, the concept of automated documentation remains an interesting avenue for future exploration. This could potentially include:
+
+- Automated generation of API documentation from docstrings
+- Creation of usage examples based on test cases
+- Maintaining an up-to-date changelog through commit message analysis
+
+These features could significantly enhance the project's documentation, making it easier for new contributors to get involved and for users to stay informed about the latest changes and features.
+
+
+# Conclusion
+
+The GSoC 2024 project with PyAfipWs has significantly enhanced the project's quality and reliability:
+
+- Formato test suites increased overall project coverage by 14%
+- 4 improved test suites and 2 new ones added another 5% coverage
+- Total coverage improvement: approximately 20%
+- Resolved various bugs, dependency issues, and conflicts
+
+Key achievements:
+1. Comprehensive test suite development
+2. VBS and COM automation testing implementation
+3. Modernization of dependencies
+4. Continuous integration improvements
+
+This project has been an incredible learning experience, providing valuable insights into open-source development, testing strategies, and collaborative coding practices.
+
+
+
+# Acknowledgements
+
+I would like to express my heartfelt gratitude to my mentors who have been instrumental in guiding me throughout this Google Summer of Code journey:
+Their expertise and unwavering support have been crucial in navigating the complexities of PyAfipWs.their insights on best practices and deep understanding of the project have been invaluable.
+## Mariano Reingart
+[![Mariano Reingart](https://img.shields.io/badge/GitHub-Mariano%20Reingart-181717?style=for-the-badge&logo=github)](https://github.com/reingart)
+
+## Nicolas Sandolwal
+[![Nicolas Sandowal](https://img.shields.io/badge/GitHub-Nicolas%20Sandolwal-181717?style=for-the-badge&logo=github)](https://github.com/NicolasSandoval)
+
+
+I am profoundly grateful for their time, effort, and the knowledge they've shared. This project's success is a testament to their excellent mentorship.
+
