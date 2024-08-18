@@ -1,7 +1,10 @@
-# GSoC'24 PSF @ PyAr pyafipws Final Submission Report - [Abhishek Soni]
+# GSoC'24 PSF @ PyAr pyafipws Final Submission Report 
+
+![Black and Gold Simple Modern Geometric Law Consultant LinkedIn Banner-2](https://github.com/user-attachments/assets/e66356b8-3f7e-4717-b93b-f81ad5886469)
+
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/89120140?v=4" alt="Abhishek Soni" width="100" style="border-radius: 100%;">
+  <h2> Abhishek Soni </h2>
   <h3>🎓 Final Year B.Tech Student | 💻 Computer Science Engineering</h3>
   <h4> Google Summer of Code 2024 Contributor</h4>
   <h5> As a passionate computer science enthusiast, I embarked on an exhilarating journey with Google Summer of Code 2024. This opportunity allowed me to contribute to pyafipws, a crucial Python library interfacing with Argentine tax authority (AFIP) web services.</h5>
@@ -53,11 +56,11 @@ This library plays a crucial role in helping Argentine businesses comply with ta
 
 ## Implemented Features
 
-### 1. Comprehensive Test Suite for Formatos Modules
+## 1. Comprehensive Test Suite for Formatos Modules
 
 As a cornerstone of my GSoC project, I spearheaded the development of an extensive testing framework for PyAfipWs, with a laser focus on the formatos modules. This initiative resulted in six meticulously crafted test suites, dramatically elevating the project's robustness and maintainability.
 
-#### 🧪 Test Suites Overview
+### 🧪 Test Suites Overview
 
 <table>
   <thead>
@@ -115,7 +118,7 @@ As a cornerstone of my GSoC project, I spearheaded the development of an extensi
   </tbody>
 </table>
 
-#### 📝 Commit Logs
+### 📝 Commit Logs
 
 <table>
   <thead>
@@ -268,7 +271,7 @@ As a cornerstone of my GSoC project, I spearheaded the development of an extensi
   </tbody>
 </table>
 
-#### 📊 Tracking Issue
+### 📊 Tracking Issue
 
 <table>
   <thead>
