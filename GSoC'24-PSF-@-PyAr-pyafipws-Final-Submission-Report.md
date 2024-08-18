@@ -48,11 +48,6 @@ This experience has been a cornerstone in my development as a software engineer,
 Join me as I unfold the story of my contributions, challenges, and growth throughout this incredible GSoC experience!
 
 
-
-
-
-
-
 ## Project Overview
 
 PyAfipWs is a comprehensive Python library designed to interact with web services provided by AFIP (Administración Federal de Ingresos Públicos), Argentina's federal tax agency. The project's primary focus is on electronic invoicing and various tax-related operations.
@@ -285,12 +280,6 @@ As a cornerstone of my GSoC project, I spearheaded the development of an extensi
   </tbody>
 </table>
 
-
-
-
-
-
-
 #### 📊 Tracking Issue
 
 <table>
@@ -310,7 +299,83 @@ As a cornerstone of my GSoC project, I spearheaded the development of an extensi
 
 
 
+## 2. Enhanced Test Coverage and New Test Suites
 
+This section details the improvements made to existing test suites and the introduction of new ones, as outlined in [PR #165](https://github.com/PyAr/pyafipws/pull/165).
+
+### Test Coverage Improvements
+
+| Test Module | Original Coverage | New Coverage | Improvement |
+|-------------|-------------------|--------------|-------------|
+| `test_pyemail.py` | 76% | **89%** | +13% |
+| `test_pyi25.py` | 82% | **86%** | +4% |
+| `test_ws_sr_padron.py` | 69% | **80%** | +11% |
+| `test_wsaa.py` | 66% | **77%** | +11% |
+| `test_cot.py` | *N/A (New)* | **74%** | +74% |
+| `test_recex1.py` | *N/A (New)* | **82%** | +82% |
+
+### 🧪 Test Suites Overview
+
+| Module | Test Suite | Coverage | Key Focus Areas | Pull Request |
+|--------|------------|----------|-----------------|--------------|
+| pyemail.py | test_pyemail.py | 89% | Email functionality, edge cases | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+| pyi25.py | test_pyi25.py | 86% | I25 barcode generation | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+| ws_sr_padron.py | test_ws_sr_padron.py | 80% | AFIP taxpayer registry interactions | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+| wsaa.py | test_wsaa.py | 77% | Authentication and authorization | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+| cot.py | test_cot.py | 74% | COT functionality | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+| recex1.py | test_recex1.py | 82% | RECEX document processing | [PR #165](https://github.com/PyAr/pyafipws/pull/165) |
+
+### 📝 Commit Logs
+
+| Module | Commit Hash | Date | Commit Message | Stats |
+|--------|-------------|------|----------------|-------|
+| test_pyemail.py | 2da128a | Jul 14, 2024 | test_pyemail.py | Files changed: 8, 1,301 insertions(+), 60 deletions(-) |
+| test_pyi25.py | 3748f93 | Jul 14, 2024 | test_pyi25.py | |
+| test_ws_sr_padron.py | 363fb2a | Jul 14, 2024 | test_ws_sr_padron.py | |
+| test_wsaa.py | 92f3c7b | Jul 14, 2024 | test_wsaa.py | |
+| test_cot.py | edcbe3a | Jul 17, 2024 | test_cot.py | |
+| test_cot.py | b6da2b6 | Jul 17, 2024 | update test_cot.py | |
+| test_recex1.py | 5e94653 | Jul 19, 2024 | test suite for recex1.py | |
+
+## 3. VBS and COM Automation Tests in PowerShell
+
+This section details the improvements made to VBS and COM automation testing using PowerShell, as outlined in [PR #168](https://github.com/PyAr/pyafipws/pull/168).
+
+### 🧪 Test Suites Overview
+
+| Module | Test Suite | Key Focus Areas | Pull Request |
+|--------|------------|-----------------|--------------|
+| Windows Installer | PowerShell Scripts | Build process, PyI25 COM server | [PR #168](https://github.com/PyAr/pyafipws/pull/168) |
+| PyQR | PowerShell Scripts | COM server integration and testing | [PR #168](https://github.com/PyAr/pyafipws/pull/168) |
+| factura_electronica.vbs | PowerShell Scripts | VBS script functionality testing | [PR #168](https://github.com/PyAr/pyafipws/pull/168) |
+
+### 📝 Detailed Commit Logs
+
+| Commit Hash | Date | Commit Message | Details | Stats |
+|-------------|------|----------------|---------|-------|
+| 9901a35 | Aug 5, 2024 | feat(windows-installer): update build process and add PyI25 COM server tests | - Update py2exe version to 0.13.0.2 in requirements-dev.txt<br>- Simplify version handling in setup_win.py<br>- Add PowerShell test script for PyI25 COM server automation<br>- Implement Pester testing framework for PyI25 in CI workflow<br>- Add step to list dist folder contents in CI workflow | Files changed: 10<br>+338 insertions<br>-42 deletions |
+| 9662e78 | Aug 5, 2024 | add PyQR COM server integration and testing | - Add PyQR component registration step in Windows installer workflow<br>- Create register_pyqr.py and register_pyqr.bat for COM server registration<br>- Update pyqr.py to include parent directory in sys.path<br>- Add new test_pyqr.ps1 for testing PyQR functionality | Files changed: 10<br>+338 insertions<br>-42 deletions |
+| c395eab | Aug 7, 2024 | feat(tests): add PowerShell tests for factura_electronica.vbs and remito_electronico_carico.vbs | - Add test_factura_electronica.ps1 to test AFIP electronic invoicing<br>- Add test_remito_electronico_carnico.ps1 to test meat shipping vouchers<br>- Update test_pyqr.ps1 to remove commented code | Files changed: 10<br>+338 insertions<br>-42 deletions |
+
+
+
+## Alternative Approach: Python Wrappers for Testing
+
+In addition to the PowerShell tests, an alternative approach using Python wrappers was explored in [PR #166](https://github.com/PyAr/pyafipws/pull/166). While this method was interesting, it was ultimately not the preferred solution for the project.
+
+### Key Points of the Python Wrapper Approach
+
+1. Utilized Python's `ctypes` library to interact with COM objects
+2. Attempted to create a more Pythonic testing environment for VBS and COM components
+3. Provided a different perspective on testing Windows-specific functionality
+
+### Reasons for Not Pursuing This Approach
+
+1. Limited compatibility with the existing Windows-centric testing infrastructure
+2. Potential issues with accurately replicating the COM environment in Python
+3. Preference for native Windows scripting solutions (PowerShell) for Windows-specific tests
+
+While the Python wrapper approach was intresting, the project ultimately benefited more from the PowerShell-based testing strategy, which aligns better with the Windows ecosystem and provides a more authentic testing environment for VBS and COM components.
 
 
 
